@@ -19,7 +19,6 @@ export const RESUME_DATA = {
   ),
   avatarUrl: 'https://avatars.githubusercontent.com/u/52101387?v=4',
   personalWebsiteUrl: '',
-  pdfName: 'wojciech_dolibog_resume.pdf',
   contact: {
     email: 'dolibog.wojtek@gmail.com',
     tel: '+48534336807',
@@ -46,7 +45,7 @@ export const RESUME_DATA = {
       thesis:
         'Thesis: "Comparative Analysis of Deep Learning Methods for Symbolic Music Generation"',
       start: '2025',
-      monthStart: 'Feb',
+      monthStart: 'Mar',
       end: '2026',
       monthEnd: 'Nov',
     },
@@ -269,7 +268,7 @@ export const RESUME_DATA = {
       description:
         "Bachelor's thesis web application for AI-powered piano music generation. Uses a custom-trained LSTM model to generate MIDI compositions based on user-specified genre, tempo, length, and randomness.",
       link: {
-        href: 'https://midiforge.onrender.com',
+        href: 'https://github.com/wojt707/music_gen_front',
       },
     },
     {

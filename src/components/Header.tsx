@@ -1,4 +1,4 @@
-import { GlobeIcon, MailIcon, PhoneIcon, Download } from 'lucide-react'
+import { GlobeIcon, MailIcon, PhoneIcon/*, Download*/ } from 'lucide-react'
 import {
   Avatar,
   AvatarFallback,
