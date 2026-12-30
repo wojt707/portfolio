@@ -25,13 +25,13 @@ const ResumePage: React.FC = () => {
         <div className="space-y-8 print:space-y-4">
           <Summary summary={RESUME_DATA.summary} />
 
-          <Education education={RESUME_DATA.education} />
-
           <WorkExperience work={RESUME_DATA.work} />
 
-          <Skills skills={RESUME_DATA.skills} />
-
           <Projects projects={RESUME_DATA.projects} />
+
+          <Education education={RESUME_DATA.education} />
+
+          <Skills skills={RESUME_DATA.skills} />
         </div>
         <div className="py-4 font-mono text-center">
           © Wojciech Dolibóg {new Date().getFullYear()}

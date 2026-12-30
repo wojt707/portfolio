@@ -92,6 +92,11 @@ const EducationItem: React.FC<EducationItemProps> = ({ education }) => {
       <div className="mt-2 text-pretty font-mono text-sm text-foreground/80">
         {degree}
       </div>
+      {'thesis' in education && education.thesis && (
+        <div className="mt-1 text-pretty font-mono text-xs text-muted-foreground">
+          {education.thesis}
+        </div>
+      )}
     </div>
   )
 }

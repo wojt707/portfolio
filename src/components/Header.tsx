@@ -112,7 +112,7 @@ const ContactButtons: React.FC<ContactButtonsProps> = ({
           </TooltipContent>
         </Tooltip>
       ))}
-      <Tooltip>
+      {/* <Tooltip>
         <TooltipTrigger asChild>
           <Button className="size-8" variant="outline" size="icon" asChild>
             <a
@@ -127,7 +127,7 @@ const ContactButtons: React.FC<ContactButtonsProps> = ({
         <TooltipContent>
           <p>{RESUME_DATA.pdfName}</p>
         </TooltipContent>
-      </Tooltip>
+      </Tooltip> */}
     </div>
   )
 }

@@ -3,16 +3,18 @@ import { GitHubIcon, LinkedInIcon } from '@/components/icons'
 export const RESUME_DATA = {
   name: 'Wojciech Dolibóg',
   initials: 'WD',
-  location: 'Radzionków, Poland, CET',
-  locationLink: 'https://www.google.com/maps/place/Radzionków',
-  about: 'I build software that works.',
+  location: 'Katowice, Poland, CET',
+  locationLink: 'https://www.google.com/maps/place/Katowice',
+  about: 'Full-Stack Software Developer · MSc in Data Science',
   summary: (
     <>
-      As a software developer exploring various technical fields,
-      mainly full-stack development and machine learning, I focus on
-      writing clean code. I don’t pretend to know everything, but I
-      know how to find the answers and I work hard to solve the problems.
-      I’m excited to keep learning and taking on new challenges.
+      Full-stack software developer with an MSc in Data Science (conducted in
+      English), building reliable web applications and AI-powered systems across
+      both greenfield products and mature enterprise platforms. Experienced
+      working end-to-end in distributed international Agile teams, from API and
+      database design through frontend dashboards, cloud deployments, and CI/CD.
+      Focused on clean architecture, maintainable code, and solving practical
+      engineering problems.
     </>
   ),
   avatarUrl: 'https://avatars.githubusercontent.com/u/52101387?v=4',
@@ -36,11 +38,25 @@ export const RESUME_DATA = {
   },
   education: [
     {
+      school: 'Silesian University of Technology',
+      location: 'Gliwice, Poland, CET',
+      locationLink: 'https://www.google.com/maps/place/Gliwice',
+      link: 'https://www.polsl.pl',
+      degree: 'Master of Science in Data Science (conducted in English)',
+      thesis:
+        'Thesis: "Comparative Analysis of Deep Learning Methods for Symbolic Music Generation"',
+      start: '2025',
+      monthStart: 'Feb',
+      end: '2026',
+      monthEnd: 'Nov',
+    },
+    {
       school: 'University of Porto',
       location: 'Porto, Portugal, WET',
       locationLink: 'https://www.google.com/maps/place/Porto',
       link: 'https://www.up.pt/portal/en/',
-      degree: 'International mobility program, Data Science',
+      degree:
+        'International mobility program, Data Science',
       start: '2025',
       monthStart: 'Sep',
       end: '2026',
@@ -51,19 +67,8 @@ export const RESUME_DATA = {
       location: 'Gliwice, Poland, CET',
       locationLink: 'https://www.google.com/maps/place/Gliwice',
       link: 'https://www.polsl.pl',
-      degree: 'Master of Science in Data Science (conducted in English)',
-      start: '2025',
-      monthStart: 'Mar',
-      end: '2026',
-      monthEnd: 'Jun',
-    },
-    {
-      school: 'Silesian University of Technology',
-      location: 'Gliwice, Poland, CET',
-      locationLink: 'https://www.google.com/maps/place/Gliwice',
-      link: 'https://www.polsl.pl',
-      degree:
-        'Bachelor of Science in Informatics (conducted in English)',
+      degree: 'Bachelor of Science in Informatics (conducted in English)',
+      thesis: 'Thesis: "Music Composition with AI" (MIDI Forge)',
       start: '2021',
       monthStart: 'Oct',
       end: '2025',
@@ -74,11 +79,19 @@ export const RESUME_DATA = {
     {
       company: 'EY GDS',
       location: 'Katowice, Poland, CET',
-      locationLink:
-        'https://www.google.pl/maps/place/Katowice',
+      locationLink: 'https://www.google.pl/maps/place/Katowice',
       link: 'https://www.ey.com/en_gl',
       type: 'Hybrid',
-      badges: ['Angular', 'Python', 'PostgreSQL', 'Docker', 'Kubernetes'],
+      badges: [
+        'React',
+        'TypeScript',
+        'Python',
+        'FastAPI',
+        'PostgreSQL',
+        'Azure',
+        'Docker',
+        'Kubernetes',
+      ],
       title: 'Software Developer',
       start: '2025',
       monthStart: 'May',
@@ -86,16 +99,31 @@ export const RESUME_DATA = {
       monthEnd: '',
       description: (
         <>
-          <ul className="list-inside list-disc text-justify">
+          <ul className="list-inside list-disc text-justify space-y-1">
             <li>
-              Developing and maintaining full-stack applications using
-              Angular, TypeScript, Python (FastAPI), and PostgreSQL,
-              focusing on design patterns and clean architecture.
+              Built frontend dashboards and backend services across greenfield
+              client applications — including an LLM-powered document extraction
+              platform (React, TypeScript, FastAPI, PostgreSQL, Redis, Azure
+              Blob Storage) and a document risk assessment system — leveraging
+              Azure OpenAI, RAG, and OCR pipelines.
             </li>
             <li>
-              Deploying and managing containerized services with
-              Docker and Kubernetes, contributing across the stack to
-              deliver production-ready solutions.
+              Contributed to a mature (10+ year) enterprise manufacturing
+              improvement platform, executing OData migrations, refactoring
+              legacy frontend code to newer React versions, and resolving
+              security vulnerabilities.
+            </li>
+            <li>
+              Designed REST API endpoints and PostgreSQL schemas, implemented
+              SSO (Azure AD) and JWT authentication, wrote Pytest unit tests,
+              and authored GitHub Actions CI/CD workflows deploying to Microsoft
+              Azure alongside Docker and Kubernetes.
+            </li>
+            <li>
+              Collaborated in distributed international Agile teams (2-week
+              sprints), mentored 2 interns, conducted code reviews, and
+              participated in technical investigations and sprint planning in
+              Azure DevOps.
             </li>
           </ul>
         </>
@@ -116,14 +144,15 @@ export const RESUME_DATA = {
       monthEnd: 'Sep',
       description: (
         <>
-          <ul className="list-inside list-disc text-justify">
+          <ul className="list-inside list-disc text-justify space-y-1">
             <li>
-              Installing and commissioning control systems at customer facility,
-              ensuring smooth integration and functionality.
+              Installed and commissioned control systems on-site at a customer
+              manufacturing facility, working directly with English-speaking
+              clients on the factory floor under time pressure.
             </li>
             <li>
-              Programming PLCs, HMIs and SCADA systems, supporting
-              customers on-site and upgrading solutions.
+              Programmed PLCs, HMIs, and SCADA systems, supporting customers
+              on-site and upgrading production solutions.
             </li>
           </ul>
         </>
@@ -135,7 +164,7 @@ export const RESUME_DATA = {
       locationLink: 'https://www.google.com/maps/place/Radzionków',
       link: 'https://oands.com.pl',
       type: 'On-site',
-      badges: ['Java', 'Spring', 'MySQL', 'Angular', 'TypeScript'],
+      badges: ['Java', 'Spring Boot', 'MySQL', 'Angular', 'TypeScript'],
       title: 'Software Developer',
       start: '2023',
       monthStart: 'Jul',
@@ -143,13 +172,14 @@ export const RESUME_DATA = {
       monthEnd: 'Jul',
       description: (
         <>
-          <ul className="list-inside list-disc text-justify">
+          <ul className="list-inside list-disc text-justify space-y-1">
             <li>
-              Building core modules of an ERP web system using Java
-              (Spring Boot), Angular, and MySQL.
+              Built core modules of an ERP web system using Java (Spring Boot),
+              Angular, and MySQL.
             </li>
             <li>
-              Collaborating in an agile team to deliver stable, maintainable software through iterative improvements.
+              Collaborated in an agile team to deliver stable, maintainable
+              software through iterative improvements.
             </li>
           </ul>
         </>
@@ -169,13 +199,15 @@ export const RESUME_DATA = {
       monthEnd: 'Aug',
       description: (
         <>
-          <ul className="list-inside list-disc text-justify">
+          <ul className="list-inside list-disc text-justify space-y-1">
             <li>
-              Developing a production optimization web dashboard using Angular, TypeScript, HTML, and CSS, aimed at improving efficiency of manufacturing processes.
+              Developed a production optimization web dashboard using Angular,
+              TypeScript, HTML, and CSS, aimed at improving efficiency of
+              manufacturing processes.
             </li>
             <li>
-              Actively participating in code reviews, contributing to an
-              improvement in overall code quality and maintainability.
+              Participated in code reviews, contributing to overall code quality
+              and maintainability.
             </li>
           </ul>
         </>
@@ -183,34 +215,59 @@ export const RESUME_DATA = {
     },
   ],
   skills: [
-    'Python (FastAPI, Flask, Django)',
-    'Pytorch/Scikit-learn/NumPy/Pandas',
-    'Angular',
-    'React/Next.js/Vite',
-    'TypeScript',
-    'TailwindCSS/HTML/CSS',
+    'Python (FastAPI, Flask, SQLAlchemy, Pydantic, asyncio)',
+    'React / Vite / TypeScript',
+    'TanStack Query / Zustand / Zod / shadcn/ui',
+    'Angular / TailwindCSS / HTML / CSS',
+    'PostgreSQL / MySQL / Redis / SQL',
+    'REST APIs / OData / SSO (Azure AD) / JWT',
+    'PyTorch / Scikit-learn / NumPy / Pandas',
+    'Deep Learning (Transformers, LLMs, LSTM)',
+    'Microsoft Azure (App Service, Static Web Apps, Blob Storage)',
+    'Docker / Kubernetes',
+    'GitHub Actions (CI/CD) / Linux / Bash',
+    'Unit Testing (Pytest)',
     'Java (Spring Boot)',
-    'SQL (PostgreSQL, MySQL)',
-    'Cloud Computing (GCP, AWS)',
-    'Docker/Kubernetes',
-    'CI/CD',
-    'Design Patterns/Clean Architecture',
-    'Unit and Integration Testing',
+    'Clean Architecture / Design Patterns',
+    'Agile (Scrum) / Azure DevOps / GitHub Copilot',
   ],
   projects: [
     {
-      title: 'MidiForge',
+      title: 'Symbolic Music Generation (MSc Thesis)',
+      techStack: [
+        'Python',
+        'PyTorch',
+        'Transformers',
+        'LLaMA 3.2',
+        'Moonbeam',
+        'RoBERTa',
+        'PLGrid HPC',
+      ],
+      description:
+        'Comparative study of four deep learning paradigms (RNN, Transformer, crossmodal-adapted LLM, and native MIDI foundation model) on solo piano and multi-instrument GigaMIDI data. Designed an artist-disjoint partitioning pipeline to prevent data leakage and evaluated steerability and novelty via musicological descriptors, memorization tests, and a neural reverse classifier — showing pre-trained LLM attention transfers effectively to symbolic music.',
+      link: {
+        href: 'https://github.com/wojt707/music_gen',
+      },
+    },
+    {
+      title: 'Music DSL',
+      techStack: ['Java', 'Gradle', 'DSL Design', 'JSON / YAML / XML', 'MIDI'],
+      description:
+        'Multi-format external DSL (JSON, YAML, XML, plain text) and fluent Java internal DSL with an immutable domain model, validation engine, and MIDI playback supporting up to 16 tracks, chords, key signatures, and time signatures.',
+    },
+    {
+      title: 'MIDI Forge (BSc Thesis)',
       techStack: [
         'React',
-        'Typescript',
+        'TypeScript',
         'TailwindCSS',
-        'Shadcn-ui',
+        'shadcn/ui',
         'Python',
         'PyTorch',
         'Flask',
       ],
       description:
-        'AI-powered piano music generation tool. It utilizes a custom-trained LSTM model to generate MIDI compositions based on user-specified parameters such as genre, tempo, length and randomness.',
+        "Bachelor's thesis web application for AI-powered piano music generation. Uses a custom-trained LSTM model to generate MIDI compositions based on user-specified genre, tempo, length, and randomness.",
       link: {
         href: 'https://midiforge.onrender.com',
       },
@@ -219,15 +276,14 @@ export const RESUME_DATA = {
       title: 'Clinic Management',
       techStack: [
         'React',
-        'Typescript',
+        'TypeScript',
         'TailwindCSS',
-        'Shadcn-ui',
+        'shadcn/ui',
         'Java',
         'JWT',
       ],
       description:
-        'A role-based clinic management web app with authentication and dynamic UI based on user roles (receptionist, doctor, lab assistant, lab supervisor, admin). Features include among others patient registration, visit scheduling, physical examinations, lab test processing, and result validation.',
-
+        'Role-based clinic management web app with authentication and dynamic UI across five user roles (receptionist, doctor, lab assistant, lab supervisor, admin), covering patient registration, visit scheduling, physical examinations, and lab test processing.',
       link: {
         href: 'https://github.com/allmindproject',
       },
@@ -236,16 +292,16 @@ export const RESUME_DATA = {
       title: 'Driver in the Loop',
       techStack: ['Python', 'ROS', 'Raspberry Pi', 'Carla Simulator', 'Ubuntu'],
       description:
-        'A vehicle motion simulation system linking a physical test stand with a virtual environment. Uses Carla Simulator to capture vehicle dynamics and control a scaled model via servos and a DC motors, enabling real-time driver interaction.',
+        'Vehicle motion simulation system linking a physical test stand with a virtual environment. Uses Carla Simulator to capture vehicle dynamics and control a scaled model via servos and DC motors for real-time driver interaction.',
       link: {
         href: 'https://github.com/Kakub02/PBL_DriverInTheLoop',
       },
     },
     {
       title: 'Bipedal Walker TD3',
-      techStack: ['Python', 'PyTorch', 'Gymnasium', 'TD3 (Twin Delayed DDPG)'],
+      techStack: ['Python', 'PyTorch', 'Gymnasium', 'TD3'],
       description:
-        'Reinforcement learning project training a Bipedal Walker agent using the TD3 algorithm in the Gymnasium environment aimed at improving stability and motion of the agent.',
+        'Reinforcement learning project training a Bipedal Walker agent using Twin Delayed DDPG (TD3) in Gymnasium to improve stability and motion.',
       link: {
         href: 'https://github.com/wojt707/bipedal-walker-td3',
       },
@@ -254,7 +310,7 @@ export const RESUME_DATA = {
       title: 'Escape the Maze',
       techStack: ['C++', 'SFML', 'Finite State Machine'],
       description:
-        'A maze escape game built with C++ and SFML, using a finite state machine for game logic. Players navigate increasingly larger mazes, solving challenges to advance through levels.',
+        'Maze escape game built with C++ and SFML using a finite state machine for game logic across progressively larger levels.',
       link: {
         href: 'https://github.com/wojt707/maze',
       },
